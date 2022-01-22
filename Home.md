@@ -35,9 +35,7 @@ Grayscale value gets multiplied by extrusion speed value.
 This technique is known as ['Velocity painting'](https://github.com/MarkWheadon/velocity-painting) by Mark Wheadon.
 
 
-
-
-### Toolchange based on color: _(deactivated by default)_
+### Toolchange based on color:
 Every import creates the textblocks 'T0' and 'T1' in Blenders Texteditor (Shift+F11).
 Every textblock is associated with the color swatch next to it. 
 E.g. When the color white is found in vertex color map, the textblock 'T0' is inserted into the G-code once and only changes when a black segment is found and then  'T1' gets inserted.
@@ -45,26 +43,25 @@ This is the most experimental features and has the most flexibility, because you
 Color values of  'Tool' vertex color map get thresholded to white or black on export.
 
 
-
 ### Start G-code:
 Textblock 'Start' contains G-code commands inserted at the beginning of the G-code file.
 Has the following defaults:
-;nozzleboss
-G28 ;homing
-M109 S200 ;wait for hotend temp
-M190 S50 ;wait for bed temp
-M83 ;relative extrusion mode (REQUIRED)
+_;nozzleboss_  
+_G28 ;homing_  
+_M109 S200 ;wait for hotend temp_  
+_M190 S50 ;wait for bed temp_  
+_M83 ;relative extrusion mode (REQUIRED)_  
 
 
 
 ### End G-code:
 Textblock 'End' contains G-code commands inserted at the end of the G-code file.
 Has the following defaults:
-G10 ;retract
-M104 S0 ;deactivate hotend
-M140 S0 ;deactivate bed
-G28 ;homing
-M84 ;turn off motors
+_G10 ;retract_  
+_M104 S0 ;deactivate hotend_  
+_M140 S0 ;deactivate bed_  
+_G28 ;homing_  
+_M84 ;turn off motors_  
 
 
 ### Export G-code:
