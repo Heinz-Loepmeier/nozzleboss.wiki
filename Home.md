@@ -16,20 +16,20 @@ Starting from a 2D polyline (in consecutive vertex order), extruding the line in
 
 # Export settings:
 
-## Travel speed: 
+### Travel speed: 
 Is set in mm/s. Mind that the generated G-code uses mm/min.
 
 
-## Extrusion speed: 
+### Extrusion speed: 
 Is set in mm/s. Mind that the generated G-code uses mm/min.
 
-Flow multiplier: 
+### Flow multiplier: 
 Every import creates a vertex color map called 'Flow'. On export the color of each vertex gets converted to grayscale and is used as an extrusion multiplier for that segment.
 Standard range of grayscale is between 0-1, but can be remapped to new min and max values.
 Black vertex will result in a multiplier of min value.
 White will result in a multiplier of max value.
 
-Speed multiplier: 
+### Speed multiplier: 
 Same logic as flow multiplier, vertex color map is called 'Speed'.
 Grayscale value gets multiplied by extrusion speed value.
 This technique is known as ['Velocity painting'](https://github.com/MarkWheadon/velocity-painting) by Mark Wheadon.
@@ -37,7 +37,7 @@ This technique is known as ['Velocity painting'](https://github.com/MarkWheadon/
 
 
 
-Toolchange based on color: (deactivated by default)
+### Toolchange based on color: _(deactivated by default)_
 Every import creates the textblocks 'T0' and 'T1' in Blenders Texteditor (Shift+F11).
 Every textblock is associated with the color swatch next to it. 
 E.g. When the color white is found in vertex color map, the textblock 'T0' is inserted into the G-code once and only changes when a black segment is found and then  'T1' gets inserted.
@@ -46,7 +46,7 @@ Color values of  'Tool' vertex color map get thresholded to white or black on ex
 
 
 
-Start G-code:
+### Start G-code:
 Textblock 'Start' contains G-code commands inserted at the beginning of the G-code file.
 Has the following defaults:
 ;nozzleboss
@@ -57,7 +57,7 @@ M83 ;relative extrusion mode (REQUIRED)
 
 
 
-End G-code:
+### End G-code:
 Textblock 'End' contains G-code commands inserted at the end of the G-code file.
 Has the following defaults:
 G10 ;retract
@@ -67,5 +67,5 @@ G28 ;homing
 M84 ;turn off motors
 
 
-Export G-code:
+### Export G-code:
 G-code file is created in the same folder the .blend file is saved in.
