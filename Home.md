@@ -31,7 +31,7 @@ Every import creates a vertex color map called _'Flow'_.
 On export the color of each vertex gets converted to grayscale and is used as an extrusion multiplier for that segment.  
 Standard range of grayscale is between 0-1, but can be remapped to new _min_ and _max_ values.  
 Black vertex will result in a multiplier of _min_ value.  
-White will result in a multiplier of _max_ value.  
+White will result in a multiplier of _max_ value. (white is default color of new vertex color map)  
 
 ### Speed multiplier: 
 Same logic as flow multiplier, vertex color map is called _'Speed'_.  
