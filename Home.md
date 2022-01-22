@@ -3,7 +3,7 @@ For a quick tooltip description, hover over the buttons inside of Blender.
 
 # Import settings:
 
-## Line segmentation:
+### Line segmentation:
 Subdivides every Segment of the G-code recursively until no segment is bigger than given value. Needed to give enough resolution to vertex color maps and geometry modifiers.
 Performance can suffer if you set the value too small and even simple g-code/meshes can become quite dense. 8-bit controllers might stutter if you print too many segments too fast.
 
@@ -16,10 +16,12 @@ Starting from a 2D polyline (in consecutive vertex order), extruding the line in
 
 # Export settings:
 
-### Travel speed: Is set in mm/s. Mind that the generated G-code uses mm/min.
+## Travel speed: 
+Is set in mm/s. Mind that the generated G-code uses mm/min.
 
 
-### Extrusion speed: Is set in mm/s. Mind that the generated G-code uses mm/min.
+## Extrusion speed: 
+Is set in mm/s. Mind that the generated G-code uses mm/min.
 
 Flow multiplier: 
 Every import creates a vertex color map called 'Flow'. On export the color of each vertex gets converted to grayscale and is used as an extrusion multiplier for that segment.
