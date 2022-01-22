@@ -1,11 +1,14 @@
+Detailed explanation of every setting.
+For a quick tooltip description, hover over the buttons inside of Blender.
+
 # Import settings:
 
-Line segmentation:
+### # Line segmentation:
 Subdivides every Segment of the G-code recursively until no segment is bigger than given value. Needed to give enough resolution to vertex color maps and geometry modifiers.
 Performance can suffer if you set the value too small and even simple g-code/meshes can become quite dense. 8-bit controllers might stutter if you print too many segments too fast.
 
 
-Import G-code:
+### Import G-code:
 Every segment of G-code generates a polygon standing upright on its side. Height of the polygon represents the layerheight and upper horizontal edge of the polygon is the actual extrusion path of the nozzle.
 Starting from a 2D polyline (in consecutive vertex order), extruding the line in Z will result in an exportable mesh. 
 
@@ -13,7 +16,7 @@ Starting from a 2D polyline (in consecutive vertex order), extruding the line in
 
 # Export settings:
 
-Travel speed: Is set in mm/s. Mind that the generated G-code uses mm/min.
+### Travel speed: Is set in mm/s. Mind that the generated G-code uses mm/min.
 
 
 Extrusion speed: Is set in mm/s. Mind that the generated G-code uses mm/min.
