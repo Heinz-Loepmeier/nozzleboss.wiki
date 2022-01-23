@@ -27,7 +27,8 @@ Is set in mm/s. Mind that the generated G-code uses mm/min.
 Is set in mm/s. Mind that the generated G-code uses mm/min.
 
 ### Flow multiplier: 
-Every import creates a vertex color map called _'Flow'_.  
+Every import creates a vertex color map called _'Flow'_. 
+Enter vertex paint mode (Ctrl+tab+8) and select the active vertex color map in Object Data Properties-->Vertex Colors to change the vertex colors.
 On export the color of each vertex gets converted to grayscale and is used as an extrusion multiplier for that segment.  
 Standard range of grayscale is between 0-1, but can be remapped to new _min_ and _max_ values.  
 Black vertex will result in a multiplier of _min_ value.  
