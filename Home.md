@@ -37,7 +37,7 @@ White will result in a multiplier of _max_ value. (white is default color of new
 ### Speed multiplier: 
 Same logic as flow multiplier, vertex color map is called _'Speed'_.  
 Grayscale value gets multiplied by _extrusion speed_ value.  
-This technique is known as ['Velocity painting'](https://github.com/MarkWheadon/velocity-painting) by Mark Wheadon.  
+
 
 
 ### Toolchange based on color:
